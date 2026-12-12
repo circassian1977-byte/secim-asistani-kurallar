@@ -1,0 +1,5 @@
+{
+  "surum": 1,
+  "aciklama": "Öğrenen motorun ortak bilgisi: ülke → okunma oranları, yeni mağaza, yeni arama adresi, kapanan mağaza. Yalnız veri; kişisel bilgi ve kod yok. Uzantı her satırı yeniden denetler (motor.js motorUzakDogrula).",
+  "ulkeler": {}
+}
